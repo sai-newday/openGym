@@ -1,7 +1,7 @@
 {
   "opengym_plan": 1,
   "exported": "2026-11-29",
-  "name": "3 Strength + 3 Conditioning · Fat loss (Sun rest)",
+  "name": "3 Strength + 2 Conditioning + Full Body · Fat loss (Sun rest)",
   "unit": "kg",
   "week": {
     "1": [
@@ -33,20 +33,23 @@
           "id": "3905",
           "sets": 1,
           "reps": 10,
-          "note": "WARM-UP. Arm circles, each direction."
+          "restOff": true,
+          "note": "WARM-UP. Arm circles: 10 forward, 10 back, small to big. No rest, go straight to the next one."
         },
         {
           "id": "4633",
           "sets": 1,
           "reps": 5,
           "side": true,
-          "note": "WARM-UP. World’s greatest stretch, hips and T-spine."
+          "restOff": true,
+          "note": "WARM-UP. World's greatest stretch: lunge, elbow to instep, rotate the arm up. 5 per side. No rest, go straight to the next one."
         },
         {
           "id": "1503",
           "sets": 1,
           "reps": 15,
-          "note": "WARM-UP. Light band."
+          "restOff": true,
+          "note": "WARM-UP. Band pull-aparts with a light band; squeeze the shoulder blades. No rest, go straight to the next one."
         },
         {
           "id": "0743",
@@ -55,7 +58,7 @@
           "repsMin": 6,
           "prog": "double",
           "restSec": 150,
-          "note": "RIR 2. Main leg lift (replaces barbell squat). Start 30 kg; add 10 kg once all 4 sets hit 10."
+          "note": "MAIN LIFT, RIR 2. Hack squat (replaces barbell squat). Start 30 kg; add 10 kg once all 4 sets hit 10. Feet mid-plate, knees track over toes, go to parallel, drive through the whole foot. Rest 2 min 30 s between sets."
         },
         {
           "id": "0314",
@@ -65,7 +68,7 @@
           "prog": "double",
           "restSec": 120,
           "dbLoad": "each",
-          "note": "RIR 2. Weight is PER DUMBBELL. Start 10 kg each. Bench 30°; elbows 45°."
+          "note": "RIR 2. Weight is PER DUMBBELL, start 10 kg each. Bench 30°; elbows about 45° from the body; lower 2 s to chest level, press up and slightly in. Rest 2 min between sets."
         },
         {
           "id": "9698",
@@ -74,7 +77,7 @@
           "repsMin": 8,
           "prog": "double",
           "restSec": 120,
-          "note": "RIR 2. Start 18 kg. Chest on pad; pull to hips; 1 s squeeze."
+          "note": "RIR 2. Start 18 kg. Chest stays on the pad; pull the dumbbells toward your hips; 1 s squeeze at the top. Rest 2 min between sets."
         },
         {
           "id": "0599",
@@ -82,8 +85,8 @@
           "reps": 12,
           "repsMin": 10,
           "prog": "double",
-          "restSec": 75,
-          "note": "RIR 1. Start 23 kg. 3 s lowering."
+          "restSec": 60,
+          "note": "RIR 1. Start 23 kg. Pad just above the heels; curl hard, then 3 s lowering. Rest 60 s between sets."
         },
         {
           "id": "0334",
@@ -93,7 +96,7 @@
           "prog": "double",
           "restSec": 45,
           "sg": "A",
-          "note": "RIR 1. 10 kg. Lead with elbows; no swing."
+          "note": "SUPERSET A1, RIR 1. 10 kg. Lead with the elbows up to shoulder height; no swinging. Go straight into A2. Rest 45 s after each round of the pair."
         },
         {
           "id": "0200",
@@ -103,7 +106,7 @@
           "prog": "double",
           "restSec": 45,
           "sg": "A",
-          "note": "RIR 1. Elbows pinned; spread the rope at the bottom."
+          "note": "SUPERSET A2, RIR 1. Elbows pinned to your sides; spread the rope apart at the bottom. Rest 45 s after each round of the pair."
         },
         {
           "id": "0318",
@@ -114,7 +117,7 @@
           "restSec": 45,
           "side": true,
           "sg": "B",
-          "note": "RIR 1. Per arm, LEFT FIRST; right matches the left’s reps."
+          "note": "SUPERSET B1, RIR 1. Per arm, LEFT FIRST; the right arm matches the left one's reps. Bench 45°, arms hang straight down; no swinging. Go straight into B2. Rest 45 s after each round of the pair."
         },
         {
           "id": "5107",
@@ -124,14 +127,15 @@
           "prog": "double",
           "restSec": 45,
           "sg": "B",
-          "note": "No added weight. Knees to chest, curl the pelvis up; no swinging."
+          "note": "SUPERSET B2. Bodyweight only. Knees up to the chest and curl the pelvis up; lower slowly; no swinging. Rest 45 s after each round of the pair."
         },
         {
           "id": "7553",
           "sets": 1,
           "mode": "time",
           "sec": 30,
-          "note": "COOL-DOWN STRETCH. Chest."
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. Doorway chest stretch: forearm on the frame, elbow at shoulder height, step through. Breathe slowly; no bouncing."
         },
         {
           "id": "1059",
@@ -139,7 +143,8 @@
           "mode": "time",
           "sec": 30,
           "side": true,
-          "note": "COOL-DOWN STRETCH. Quads."
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. Standing quad stretch: heel to glute, knees together, hips pushed forward. Breathe slowly; no bouncing."
         },
         {
           "id": "0789",
@@ -147,7 +152,8 @@
           "mode": "time",
           "sec": 30,
           "side": true,
-          "note": "COOL-DOWN STRETCH. Hamstrings."
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. Standing hamstring stretch: heel forward, flat back, hinge at the hips. Breathe slowly; no bouncing."
         }
       ]
     },
@@ -156,6 +162,30 @@
       "name": "Zone 2 + Core",
       "emoji": "🚶",
       "ex": [
+        {
+          "id": "1368",
+          "sets": 1,
+          "reps": 10,
+          "side": true,
+          "restOff": true,
+          "note": "WARM-UP. Ankle circles, 10 each way per foot. No rest, go straight to the next one."
+        },
+        {
+          "id": "3502",
+          "sets": 1,
+          "reps": 10,
+          "side": true,
+          "restOff": true,
+          "note": "WARM-UP. Leg swings front to back, holding a rail; grow the range slowly. No rest, go straight to the next one."
+        },
+        {
+          "id": "4633",
+          "sets": 1,
+          "reps": 5,
+          "side": true,
+          "restOff": true,
+          "note": "WARM-UP. World's greatest stretch, 5 per side, to open the hips before walking. No rest, go straight to the next one."
+        },
         {
           "id": "3666",
           "sets": 1,
@@ -167,7 +197,8 @@
             "2138",
             "3004"
           ],
-          "note": "ZONE 2: you can talk in full sentences but not sing (~60–70 % max HR). Hands off the rails. Swap: elliptical, bike or outdoor brisk walk."
+          "restOff": true,
+          "note": "ZONE 2 for 40 min: you can talk in full sentences but not sing (about 60 to 70 % of max heart rate). Hands off the rails, stand tall. Swap: elliptical, bike or a brisk outdoor walk. Go straight to the core work."
         },
         {
           "id": "0463",
@@ -175,7 +206,7 @@
           "mode": "time",
           "sec": 30,
           "restSec": 30,
-          "note": "Ribs down, squeeze glutes. Add 5 s each week up to 60 s."
+          "note": "Front plank: elbows under shoulders, ribs down, squeeze the glutes. Add 5 s each week, up to 60 s. Rest 30 s between sets."
         },
         {
           "id": "1470",
@@ -184,7 +215,7 @@
           "sec": 20,
           "restSec": 30,
           "side": true,
-          "note": "Per side, LEFT FIRST. Hips high, body in one line."
+          "note": "Side plank, per side, LEFT FIRST. Hips high, body in one straight line. Rest 30 s between sets."
         },
         {
           "id": "1241",
@@ -192,7 +223,42 @@
           "reps": 10,
           "restSec": 30,
           "side": true,
-          "note": "Per side. Slow; back stays flat; 2 s hold at full reach."
+          "note": "Bird dog, per side. Move slowly; back stays flat; 2 s hold at full reach. Rest 30 s between sets."
+        },
+        {
+          "id": "1398",
+          "sets": 1,
+          "mode": "time",
+          "sec": 30,
+          "side": true,
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. Calf stretch against the wall: back heel down, knee straight. The incline walk works the calves hard. Breathe slowly; no bouncing."
+        },
+        {
+          "id": "0789",
+          "sets": 1,
+          "mode": "time",
+          "sec": 30,
+          "side": true,
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. Standing hamstring stretch: heel forward, flat back, hinge at the hips. Breathe slowly; no bouncing."
+        },
+        {
+          "id": "1949",
+          "sets": 1,
+          "mode": "time",
+          "sec": 30,
+          "side": true,
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. Standing hip flexor stretch: tuck the pelvis, squeeze the back glute. Breathe slowly; no bouncing."
+        },
+        {
+          "id": "1482",
+          "sets": 1,
+          "mode": "time",
+          "sec": 30,
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. Cobra: hips on the floor, press up gently to stretch the abs after the core work. Breathe slowly; no bouncing."
         }
       ]
     },
@@ -205,21 +271,24 @@
           "id": "4580",
           "sets": 1,
           "reps": 10,
-          "note": "WARM-UP. Cat-cow, spine mobility."
+          "restOff": true,
+          "note": "WARM-UP. Cat-cow: slow, round then arch the whole spine. No rest, go straight to the next one."
         },
         {
           "id": "3502",
           "sets": 1,
           "reps": 10,
           "side": true,
-          "note": "WARM-UP. Leg swings front/back."
+          "restOff": true,
+          "note": "WARM-UP. Leg swings front to back; grow the range slowly. No rest, go straight to the next one."
         },
         {
           "id": "5055",
           "sets": 1,
           "mode": "time",
           "sec": 20,
-          "note": "WARM-UP. Dead hang from the bar."
+          "restOff": true,
+          "note": "WARM-UP. Dead hang from the bar, shoulders relaxed, for 20 s. No rest, go straight to the next one."
         },
         {
           "id": "0085",
@@ -228,7 +297,7 @@
           "repsMin": 6,
           "prog": "double",
           "restSec": 150,
-          "note": "RIR 2. USE STRAPS. Start 30 kg; add 5 kg once all 4 sets hit 8. Bar scrapes thighs; hips back."
+          "note": "MAIN LIFT, RIR 2. USE STRAPS. Start 30 kg; add 5 kg once all 4 sets hit 8. Soft knees, bar scrapes the thighs, push the hips back until the hamstrings stretch, then stand tall. Rest 2 min 30 s between sets."
         },
         {
           "id": "0572",
@@ -237,7 +306,7 @@
           "repsMin": 6,
           "prog": "double",
           "restSec": 120,
-          "note": "RIR 1. Weight = ASSISTANCE: less is progress. Start 36 kg. Underhand, shoulder width."
+          "note": "RIR 1. Weight = ASSISTANCE, so less is progress. Start 36 kg. Underhand grip, shoulder width; chin over the bar; 3 s down. Rest 2 min between sets."
         },
         {
           "id": "0405",
@@ -246,7 +315,7 @@
           "repsMin": 6,
           "prog": "double",
           "restSec": 120,
-          "note": "RIR 2. Stay on 16 kg until 3×10. No shrugging."
+          "note": "RIR 2. Stay on 16 kg until 3 x 10. Back against the pad, press from ear level to overhead; no shrugging. Rest 2 min between sets."
         },
         {
           "id": "2290",
@@ -256,7 +325,7 @@
           "prog": "double",
           "restSec": 90,
           "side": true,
-          "note": "RIR 2. Per leg, LEFT LEADS; right matches. Start 8 kg each hand."
+          "note": "RIR 2. Per leg, LEFT LEADS; the right matches. Start 8 kg each hand. Rear foot on the bench, drop the back knee straight down. Rest 90 s between sets."
         },
         {
           "id": "0861",
@@ -265,7 +334,7 @@
           "repsMin": 10,
           "prog": "double",
           "restSec": 90,
-          "note": "RIR 2. 39 kg until 3×12. Chest tall; 1 s squeeze."
+          "note": "RIR 2. 39 kg until 3 x 12. Chest tall, pull to the belly button, 1 s squeeze. Rest 90 s between sets."
         },
         {
           "id": "0009",
@@ -273,9 +342,9 @@
           "reps": 12,
           "repsMin": 8,
           "prog": "double",
-          "restSec": 60,
+          "restSec": 45,
           "sg": "A",
-          "note": "RIR 1. Weight = ASSISTANCE. Slight forward lean for chest."
+          "note": "SUPERSET A1, RIR 1. Weight = ASSISTANCE. Slight forward lean for chest; lower until the upper arms are level. Go straight into A2. Rest 45 s after each round of the pair."
         },
         {
           "id": "0313",
@@ -283,9 +352,9 @@
           "reps": 15,
           "repsMin": 10,
           "prog": "double",
-          "restSec": 60,
+          "restSec": 45,
           "sg": "A",
-          "note": "RIR 1. Neutral grip; no swing."
+          "note": "SUPERSET A2, RIR 1. Neutral grip, elbows by your sides; no swinging. Rest 45 s after each round of the pair."
         },
         {
           "id": "2910",
@@ -293,7 +362,7 @@
           "reps": 30,
           "restSec": 60,
           "side": true,
-          "note": "30 m per side, LEFT FIRST. 16 kg. Shoulders level; do not lean away."
+          "note": "Suitcase carry, 30 m per side, LEFT FIRST. 16 kg. Shoulders level, do not lean away from the weight. Rest 60 s between sets."
         },
         {
           "id": "0789",
@@ -301,7 +370,8 @@
           "mode": "time",
           "sec": 30,
           "side": true,
-          "note": "COOL-DOWN STRETCH. Hamstrings."
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. Standing hamstring stretch: heel forward, flat back, hinge at the hips. Breathe slowly; no bouncing."
         },
         {
           "id": "1056",
@@ -309,7 +379,8 @@
           "mode": "time",
           "sec": 30,
           "side": true,
-          "note": "COOL-DOWN STRETCH. Glutes."
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. Lying glute stretch: ankle over the opposite knee, pull the leg toward you. Breathe slowly; no bouncing."
         },
         {
           "id": "1801",
@@ -317,7 +388,8 @@
           "mode": "time",
           "sec": 30,
           "side": true,
-          "note": "COOL-DOWN STRETCH. Lats."
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. One-arm lat stretch: hold a post, sit the hips back and away. Breathe slowly; no bouncing."
         }
       ]
     },
@@ -326,6 +398,29 @@
       "name": "Intervals + Mobility",
       "emoji": "🚴",
       "ex": [
+        {
+          "id": "3502",
+          "sets": 1,
+          "reps": 10,
+          "side": true,
+          "restOff": true,
+          "note": "WARM-UP. Leg swings front to back; grow the range slowly. No rest, go straight to the next one."
+        },
+        {
+          "id": "4630",
+          "sets": 1,
+          "reps": 10,
+          "side": true,
+          "restOff": true,
+          "note": "WARM-UP. Leg swings side to side, holding a rail. No rest, go straight to the next one."
+        },
+        {
+          "id": "3561",
+          "sets": 1,
+          "reps": 10,
+          "restOff": true,
+          "note": "WARM-UP. Glute bridge march: hips up and level, lift one knee at a time. No rest, go straight to the next one."
+        },
         {
           "id": "2138",
           "sets": 1,
@@ -336,20 +431,24 @@
             "2192",
             "3666"
           ],
-          "note": "5 min easy, then 8 rounds of 30 s HARD (can’t talk) / 90 s easy, then 4 min easy. Swap: rower, elliptical or steep incline walk."
+          "restOff": true,
+          "note": "5 min easy, then 8 rounds of 30 s HARD (too hard to talk) and 90 s easy, then 4 min easy to cool down. Swap: rower, elliptical or a steep incline walk."
         },
         {
           "id": "4633",
           "sets": 1,
-          "reps": 5,
+          "mode": "time",
+          "sec": 30,
           "side": true,
-          "note": "MOBILITY. World’s greatest stretch."
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. World's greatest stretch, slow, 5 per side. Breathe slowly; no bouncing."
         },
         {
           "id": "4555",
           "sets": 1,
           "reps": 10,
-          "note": "MOBILITY. 90/90 hip switches, slow."
+          "restOff": true,
+          "note": "COOL-DOWN MOBILITY. 90/90 hip switches: sit tall, rotate both knees side to side, slowly. 10 switches."
         },
         {
           "id": "4557",
@@ -357,20 +456,25 @@
           "mode": "time",
           "sec": 45,
           "side": true,
-          "note": "MOBILITY. Couch stretch: undoes the desk-sitting hip flexors."
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. Couch stretch: back knee against the wall, squeeze the glute. Undoes the desk-sitting hip flexors. Breathe slowly; no bouncing."
         },
         {
-          "id": "4580",
+          "id": "0789",
           "sets": 1,
-          "reps": 10,
-          "note": "MOBILITY. Cat-cow."
+          "mode": "time",
+          "sec": 30,
+          "side": true,
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. Standing hamstring stretch: heel forward, flat back, hinge at the hips. Breathe slowly; no bouncing."
         },
         {
           "id": "0945",
           "sets": 1,
           "mode": "time",
           "sec": 60,
-          "note": "MOBILITY. Child’s pose, slow belly breathing."
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. Child's pose: arms long, sink the hips back, slow belly breathing. Breathe slowly; no bouncing."
         }
       ]
     },
@@ -383,20 +487,23 @@
           "id": "3905",
           "sets": 1,
           "reps": 10,
-          "note": "WARM-UP. Arm circles, each direction."
+          "restOff": true,
+          "note": "WARM-UP. Arm circles: 10 forward, 10 back, small to big. No rest, go straight to the next one."
         },
         {
           "id": "8052",
           "sets": 1,
           "reps": 8,
           "side": true,
-          "note": "WARM-UP. Thoracic opener."
+          "restOff": true,
+          "note": "WARM-UP. Kneeling thoracic rotation: hand behind the head, turn the elbow to the ceiling. No rest, go straight to the next one."
         },
         {
           "id": "1503",
           "sets": 1,
           "reps": 15,
-          "note": "WARM-UP. Light band."
+          "restOff": true,
+          "note": "WARM-UP. Band pull-aparts with a light band; squeeze the shoulder blades. No rest, go straight to the next one."
         },
         {
           "id": "2267",
@@ -405,7 +512,7 @@
           "repsMin": 10,
           "prog": "double",
           "restSec": 120,
-          "note": "RIR 2. 60 kg until 3×12. Stop before the hips tuck."
+          "note": "RIR 2. 60 kg until 3 x 12. Feet shoulder width mid-platform; lower until just before the hips tuck; no hard lockout. Rest 2 min between sets."
         },
         {
           "id": "0576",
@@ -414,7 +521,7 @@
           "repsMin": 10,
           "prog": "double",
           "restSec": 90,
-          "note": "RIR 2. 39 kg until 3×12. Handles at nipple line."
+          "note": "RIR 2. 39 kg until 3 x 12. Handles at nipple line; shoulder blades back against the pad. Rest 90 s between sets."
         },
         {
           "id": "7583",
@@ -423,7 +530,7 @@
           "repsMin": 10,
           "prog": "double",
           "restSec": 90,
-          "note": "RIR 2. 37 kg. Lean back 10–15°; pull to sternum."
+          "note": "RIR 2. 37 kg. Lean back 10 to 15°; pull to the top of the sternum; 1 s squeeze. Rest 90 s between sets."
         },
         {
           "id": "2146",
@@ -432,7 +539,7 @@
           "repsMin": 8,
           "prog": "double",
           "restSec": 90,
-          "note": "RIR 2. Replaces barbell hip thrust. Chin tucked; 1 s squeeze at the top."
+          "note": "RIR 2. Replaces barbell hip thrust. Chin tucked, ribs down; 1 s squeeze at the top. Rest 90 s between sets."
         },
         {
           "id": "0292",
@@ -440,9 +547,9 @@
           "reps": 12,
           "repsMin": 10,
           "prog": "double",
-          "restSec": 75,
+          "restSec": 90,
           "side": true,
-          "note": "RIR 2. Per arm, LEFT FIRST. 14 kg until 3×12."
+          "note": "RIR 2. Per arm, LEFT FIRST. 14 kg until 3 x 12. Hand and knee on the bench; pull to the hip; no torso twist. Rest 90 s between sets."
         },
         {
           "id": "5609",
@@ -452,7 +559,7 @@
           "prog": "double",
           "restSec": 45,
           "sg": "A",
-          "note": "RIR 1. Rope at eye height; pull to forehead."
+          "note": "SUPERSET A1, RIR 1. Rope at eye height; pull to the forehead, thumbs back. Go straight into A2. Rest 45 s after each round of the pair."
         },
         {
           "id": "0194",
@@ -462,7 +569,7 @@
           "prog": "double",
           "restSec": 45,
           "sg": "A",
-          "note": "RIR 1. Use ONE stack setting and log the same number each time."
+          "note": "SUPERSET A2, RIR 1. Use ONE stack setting and log the same number each time. Elbows narrow; full stretch behind the head. Rest 45 s after each round of the pair."
         },
         {
           "id": "0605",
@@ -472,7 +579,7 @@
           "prog": "double",
           "restSec": 45,
           "sg": "B",
-          "note": "RIR 1. 85 kg. 2 s pause stretched at the bottom."
+          "note": "SUPERSET B1, RIR 1. 85 kg. 2 s pause stretched at the bottom, full rise at the top. Go straight into B2. Rest 45 s after each round of the pair."
         },
         {
           "id": "0276",
@@ -481,7 +588,7 @@
           "restSec": 45,
           "side": true,
           "sg": "B",
-          "note": "Per side. Lower back pressed into the floor the whole time."
+          "note": "SUPERSET B2. Dead bug, per side. Lower back pressed into the floor the whole time. Rest 45 s after each round of the pair."
         },
         {
           "id": "1801",
@@ -489,7 +596,8 @@
           "mode": "time",
           "sec": 30,
           "side": true,
-          "note": "COOL-DOWN STRETCH. Lats."
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. One-arm lat stretch: hold a post, sit the hips back and away. Breathe slowly; no bouncing."
         },
         {
           "id": "0643",
@@ -497,7 +605,8 @@
           "mode": "time",
           "sec": 30,
           "side": true,
-          "note": "COOL-DOWN STRETCH. Triceps."
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. Overhead triceps stretch: hand down the back, gently push the elbow. Breathe slowly; no bouncing."
         },
         {
           "id": "1398",
@@ -505,25 +614,74 @@
           "mode": "time",
           "sec": 30,
           "side": true,
-          "note": "COOL-DOWN STRETCH. Calves."
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. Calf stretch against the wall: back heel down, knee straight. Breathe slowly; no bouncing."
         }
       ]
     },
     {
       "id": "og3-long-walk",
-      "name": "Long Walk + Core",
+      "name": "Full Body + Walk",
       "emoji": "🌳",
       "ex": [
         {
-          "id": "3004",
+          "id": "3905",
           "sets": 1,
-          "min": 60,
-          "speed": 5.5,
-          "subs": [
-            "2258",
-            "3666"
-          ],
-          "note": "Outdoors, steady brisk pace. Fine to split into 2 × 30 min."
+          "reps": 10,
+          "restOff": true,
+          "note": "WARM-UP. Arm circles: 10 forward, 10 back, small to big. No rest, go straight to the next one."
+        },
+        {
+          "id": "4633",
+          "sets": 1,
+          "reps": 5,
+          "side": true,
+          "restOff": true,
+          "note": "WARM-UP. World's greatest stretch, 5 per side. No rest, go straight to the next one."
+        },
+        {
+          "id": "3561",
+          "sets": 1,
+          "reps": 10,
+          "restOff": true,
+          "note": "WARM-UP. Glute bridge march: hips up and level, lift one knee at a time. No rest, go straight to the next one."
+        },
+        {
+          "id": "1760",
+          "sets": 3,
+          "reps": 12,
+          "repsMin": 8,
+          "prog": "double",
+          "restSec": 90,
+          "note": "RIR 2. Moderate day after Friday, so keep 1 to 2 reps more in reserve than Monday. Hold one dumbbell at the chest; sit between the heels; elbows inside the knees. Rest 90 s between sets."
+        },
+        {
+          "id": "0289",
+          "sets": 3,
+          "reps": 12,
+          "repsMin": 8,
+          "prog": "double",
+          "restSec": 90,
+          "dbLoad": "each",
+          "note": "RIR 2. Weight is PER DUMBBELL. Flat bench; shoulder blades pinched; lower 2 s to chest level. Rest 90 s between sets."
+        },
+        {
+          "id": "0017",
+          "sets": 3,
+          "reps": 10,
+          "repsMin": 6,
+          "prog": "double",
+          "restSec": 90,
+          "note": "RIR 2. Weight = ASSISTANCE, so less is progress. Overhand grip, a bit wider than shoulders; chest up to the bar. Rest 90 s between sets."
+        },
+        {
+          "id": "1459",
+          "sets": 3,
+          "reps": 12,
+          "repsMin": 10,
+          "prog": "double",
+          "restSec": 90,
+          "note": "RIR 2. Light: Wednesday is the heavy hinge. Dumbbells slide down the thighs; hips back; flat back; stand tall. Rest 90 s between sets."
         },
         {
           "id": "0276",
@@ -531,7 +689,7 @@
           "reps": 10,
           "restSec": 30,
           "side": true,
-          "note": "Per side. Slow and controlled."
+          "note": "Dead bug, per side. Slow and controlled; lower back stays on the floor. Rest 30 s between sets."
         },
         {
           "id": "0463",
@@ -539,7 +697,63 @@
           "mode": "time",
           "sec": 45,
           "restSec": 30,
-          "note": "Ribs down, glutes tight."
+          "note": "Front plank: ribs down, glutes tight. Rest 30 s between sets."
+        },
+        {
+          "id": "3004",
+          "sets": 1,
+          "min": 30,
+          "speed": 5.5,
+          "subs": [
+            "2258",
+            "3666"
+          ],
+          "restOff": true,
+          "note": "Brisk walk for 30 min, outdoors if you can, at a pace where talking takes effort. Extend to 60 min on a free day."
+        },
+        {
+          "id": "1059",
+          "sets": 1,
+          "mode": "time",
+          "sec": 30,
+          "side": true,
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. Standing quad stretch: heel to glute, knees together, hips pushed forward. Breathe slowly; no bouncing."
+        },
+        {
+          "id": "0789",
+          "sets": 1,
+          "mode": "time",
+          "sec": 30,
+          "side": true,
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. Standing hamstring stretch: heel forward, flat back, hinge at the hips. Breathe slowly; no bouncing."
+        },
+        {
+          "id": "7553",
+          "sets": 1,
+          "mode": "time",
+          "sec": 30,
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. Doorway chest stretch: forearm on the frame, elbow at shoulder height, step through. Breathe slowly; no bouncing."
+        },
+        {
+          "id": "1801",
+          "sets": 1,
+          "mode": "time",
+          "sec": 30,
+          "side": true,
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. One-arm lat stretch: hold a post, sit the hips back and away. Breathe slowly; no bouncing."
+        },
+        {
+          "id": "1398",
+          "sets": 1,
+          "mode": "time",
+          "sec": 30,
+          "side": true,
+          "restOff": true,
+          "note": "COOL-DOWN STRETCH. Calf stretch against the wall: back heel down, knee straight. Breathe slowly; no bouncing."
         }
       ]
     }
