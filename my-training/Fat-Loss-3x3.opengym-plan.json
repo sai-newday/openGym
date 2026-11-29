@@ -1,7 +1,7 @@
 {
   "opengym_plan": 1,
   "exported": "2026-11-29",
-  "name": "3 Strength + 2 Conditioning + Full Body · Fat loss (Sun rest)",
+  "name": "12-Week Fat Loss · 3 Strength + 2 Conditioning + Full Body (Sun rest)",
   "unit": "kg",
   "week": {
     "1": [
@@ -621,7 +621,7 @@
     },
     {
       "id": "og3-long-walk",
-      "name": "Full Body + Walk",
+      "name": "Full Body + Ladders + Walk",
       "emoji": "🌳",
       "ex": [
         {
@@ -653,26 +653,45 @@
           "repsMin": 8,
           "prog": "double",
           "restSec": 90,
-          "note": "RIR 2. Moderate day after Friday, so keep 1 to 2 reps more in reserve than Monday. Hold one dumbbell at the chest; sit between the heels; elbows inside the knees. Rest 90 s between sets."
+          "note": "RIR 2. Moderate day after Friday: keep 1 to 2 reps more in reserve than Monday. Hold one dumbbell at the chest; sit between the heels; elbows inside the knees. Rest 90 s between sets."
         },
         {
-          "id": "0289",
-          "sets": 3,
-          "reps": 12,
-          "repsMin": 8,
-          "prog": "double",
+          "id": "0662",
+          "sets": 4,
+          "reps": 1,
+          "pyramid": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "pyramidRest": [
+            10,
+            20,
+            30,
+            0
+          ],
           "restSec": 90,
-          "dbLoad": "each",
-          "note": "RIR 2. Weight is PER DUMBBELL. Flat bench; shoulder blades pinched; lower 2 s to chest level. Rest 90 s between sets."
+          "note": "PUSH-UP LADDER. Weeks 1-4: 1-2-3-4 (10 reps). Weeks 5-8: add a 5 rung, 1-2-3-4-5. Weeks 9-12: 2-4-6-8. Body straight from head to heels, chest to a fist off the floor. If a rung breaks form, finish the ladder with hands on a bench and stay on this phase. Rest 10 s per rep just done between rungs, then 90 s after the ladder."
         },
         {
           "id": "0017",
-          "sets": 3,
-          "reps": 10,
-          "repsMin": 6,
-          "prog": "double",
+          "sets": 4,
+          "reps": 1,
+          "pyramid": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "pyramidRest": [
+            15,
+            30,
+            45,
+            0
+          ],
           "restSec": 90,
-          "note": "RIR 2. Weight = ASSISTANCE, so less is progress. Overhand grip, a bit wider than shoulders; chest up to the bar. Rest 90 s between sets."
+          "note": "PULL-UP LADDER. Weight = ASSISTANCE: start at 36 kg, the same as your chin-ups. Weeks 1-4: 1-2-3-4 (10 reps). Weeks 5-8: add a 5 rung, 1-2-3-4-5. Weeks 9-12: same ladder with 5 kg less assistance. Overhand grip, chest to the bar, 2 s down. If a rung breaks, stop the ladder there and log it. Rest 15 s per rep just done between rungs, then 90 s after the ladder."
         },
         {
           "id": "1459",
@@ -758,5 +777,70 @@
       ]
     }
   ],
-  "customEx": []
+  "customEx": [],
+  "programme_fmt": 1,
+  "programmes": [
+    {
+      "id": "og3-12wk",
+      "name": "12-Week Fat Loss Block",
+      "weeks": [
+        {
+          "rpe": 7
+        },
+        {
+          "rpe": 7.5
+        },
+        {
+          "rpe": 8
+        },
+        {
+          "deload": true
+        },
+        {
+          "rpe": 7.5
+        },
+        {
+          "rpe": 8
+        },
+        {
+          "rpe": 8.5
+        },
+        {
+          "deload": true
+        },
+        {
+          "rpe": 8
+        },
+        {
+          "rpe": 8.5
+        },
+        {
+          "rpe": 9
+        },
+        {
+          "deload": true
+        }
+      ],
+      "days": {
+        "1": [
+          "og3-strength-a"
+        ],
+        "2": [
+          "og3-cardio-z2"
+        ],
+        "3": [
+          "og3-strength-b"
+        ],
+        "4": [
+          "og3-cardio-int"
+        ],
+        "5": [
+          "og3-strength-c"
+        ],
+        "6": [
+          "og3-long-walk"
+        ]
+      }
+    }
+  ]
 }
