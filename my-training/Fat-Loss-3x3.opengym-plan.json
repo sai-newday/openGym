@@ -1,0 +1,548 @@
+{
+  "opengym_plan": 1,
+  "exported": "2026-11-29",
+  "name": "3 Strength + 3 Conditioning · Fat loss (Sun rest)",
+  "unit": "kg",
+  "week": {
+    "1": [
+      "og3-strength-a"
+    ],
+    "2": [
+      "og3-cardio-z2"
+    ],
+    "3": [
+      "og3-strength-b"
+    ],
+    "4": [
+      "og3-cardio-int"
+    ],
+    "5": [
+      "og3-strength-c"
+    ],
+    "6": [
+      "og3-long-walk"
+    ]
+  },
+  "routines": [
+    {
+      "id": "og3-strength-a",
+      "name": "Strength A · Squat & Push",
+      "emoji": "🏋️",
+      "ex": [
+        {
+          "id": "3905",
+          "sets": 1,
+          "reps": 10,
+          "note": "WARM-UP. Arm circles, each direction."
+        },
+        {
+          "id": "4633",
+          "sets": 1,
+          "reps": 5,
+          "side": true,
+          "note": "WARM-UP. World’s greatest stretch, hips and T-spine."
+        },
+        {
+          "id": "1503",
+          "sets": 1,
+          "reps": 15,
+          "note": "WARM-UP. Light band."
+        },
+        {
+          "id": "0743",
+          "sets": 4,
+          "reps": 10,
+          "repsMin": 6,
+          "prog": "double",
+          "restSec": 150,
+          "note": "RIR 2. Main leg lift (replaces barbell squat). Start 30 kg; add 10 kg once all 4 sets hit 10."
+        },
+        {
+          "id": "0314",
+          "sets": 4,
+          "reps": 10,
+          "repsMin": 6,
+          "prog": "double",
+          "restSec": 120,
+          "dbLoad": "each",
+          "note": "RIR 2. Weight is PER DUMBBELL. Start 10 kg each. Bench 30°; elbows 45°."
+        },
+        {
+          "id": "9698",
+          "sets": 4,
+          "reps": 12,
+          "repsMin": 8,
+          "prog": "double",
+          "restSec": 120,
+          "note": "RIR 2. Start 18 kg. Chest on pad; pull to hips; 1 s squeeze."
+        },
+        {
+          "id": "0599",
+          "sets": 3,
+          "reps": 12,
+          "repsMin": 10,
+          "prog": "double",
+          "restSec": 75,
+          "note": "RIR 1. Start 23 kg. 3 s lowering."
+        },
+        {
+          "id": "0334",
+          "sets": 3,
+          "reps": 20,
+          "repsMin": 12,
+          "prog": "double",
+          "restSec": 45,
+          "sg": "A",
+          "note": "RIR 1. 10 kg. Lead with elbows; no swing."
+        },
+        {
+          "id": "0200",
+          "sets": 3,
+          "reps": 15,
+          "repsMin": 12,
+          "prog": "double",
+          "restSec": 45,
+          "sg": "A",
+          "note": "RIR 1. Elbows pinned; spread the rope at the bottom."
+        },
+        {
+          "id": "0318",
+          "sets": 3,
+          "reps": 12,
+          "repsMin": 10,
+          "prog": "double",
+          "restSec": 45,
+          "side": true,
+          "sg": "B",
+          "note": "RIR 1. Per arm, LEFT FIRST; right matches the left’s reps."
+        },
+        {
+          "id": "5107",
+          "sets": 3,
+          "reps": 15,
+          "repsMin": 8,
+          "prog": "double",
+          "restSec": 45,
+          "sg": "B",
+          "note": "No added weight. Knees to chest, curl the pelvis up; no swinging."
+        },
+        {
+          "id": "7553",
+          "sets": 1,
+          "mode": "time",
+          "sec": 30,
+          "note": "COOL-DOWN STRETCH. Chest."
+        },
+        {
+          "id": "1059",
+          "sets": 1,
+          "mode": "time",
+          "sec": 30,
+          "side": true,
+          "note": "COOL-DOWN STRETCH. Quads."
+        },
+        {
+          "id": "0789",
+          "sets": 1,
+          "mode": "time",
+          "sec": 30,
+          "side": true,
+          "note": "COOL-DOWN STRETCH. Hamstrings."
+        }
+      ]
+    },
+    {
+      "id": "og3-cardio-z2",
+      "name": "Zone 2 + Core",
+      "emoji": "🚶",
+      "ex": [
+        {
+          "id": "3666",
+          "sets": 1,
+          "min": 40,
+          "speed": 5,
+          "incline": 8,
+          "subs": [
+            "2192",
+            "2138",
+            "3004"
+          ],
+          "note": "ZONE 2: you can talk in full sentences but not sing (~60–70 % max HR). Hands off the rails. Swap: elliptical, bike or outdoor brisk walk."
+        },
+        {
+          "id": "0463",
+          "sets": 3,
+          "mode": "time",
+          "sec": 30,
+          "restSec": 30,
+          "note": "Ribs down, squeeze glutes. Add 5 s each week up to 60 s."
+        },
+        {
+          "id": "1470",
+          "sets": 3,
+          "mode": "time",
+          "sec": 20,
+          "restSec": 30,
+          "side": true,
+          "note": "Per side, LEFT FIRST. Hips high, body in one line."
+        },
+        {
+          "id": "1241",
+          "sets": 3,
+          "reps": 10,
+          "restSec": 30,
+          "side": true,
+          "note": "Per side. Slow; back stays flat; 2 s hold at full reach."
+        }
+      ]
+    },
+    {
+      "id": "og3-strength-b",
+      "name": "Strength B · Hinge & Pull",
+      "emoji": "💪",
+      "ex": [
+        {
+          "id": "4580",
+          "sets": 1,
+          "reps": 10,
+          "note": "WARM-UP. Cat-cow, spine mobility."
+        },
+        {
+          "id": "3502",
+          "sets": 1,
+          "reps": 10,
+          "side": true,
+          "note": "WARM-UP. Leg swings front/back."
+        },
+        {
+          "id": "5055",
+          "sets": 1,
+          "mode": "time",
+          "sec": 20,
+          "note": "WARM-UP. Dead hang from the bar."
+        },
+        {
+          "id": "0085",
+          "sets": 4,
+          "reps": 8,
+          "repsMin": 6,
+          "prog": "double",
+          "restSec": 150,
+          "note": "RIR 2. USE STRAPS. Start 30 kg; add 5 kg once all 4 sets hit 8. Bar scrapes thighs; hips back."
+        },
+        {
+          "id": "0572",
+          "sets": 4,
+          "reps": 10,
+          "repsMin": 6,
+          "prog": "double",
+          "restSec": 120,
+          "note": "RIR 1. Weight = ASSISTANCE: less is progress. Start 36 kg. Underhand, shoulder width."
+        },
+        {
+          "id": "0405",
+          "sets": 3,
+          "reps": 10,
+          "repsMin": 6,
+          "prog": "double",
+          "restSec": 120,
+          "note": "RIR 2. Stay on 16 kg until 3×10. No shrugging."
+        },
+        {
+          "id": "2290",
+          "sets": 3,
+          "reps": 10,
+          "repsMin": 8,
+          "prog": "double",
+          "restSec": 90,
+          "side": true,
+          "note": "RIR 2. Per leg, LEFT LEADS; right matches. Start 8 kg each hand."
+        },
+        {
+          "id": "0861",
+          "sets": 3,
+          "reps": 12,
+          "repsMin": 10,
+          "prog": "double",
+          "restSec": 90,
+          "note": "RIR 2. 39 kg until 3×12. Chest tall; 1 s squeeze."
+        },
+        {
+          "id": "0009",
+          "sets": 3,
+          "reps": 12,
+          "repsMin": 8,
+          "prog": "double",
+          "restSec": 60,
+          "sg": "A",
+          "note": "RIR 1. Weight = ASSISTANCE. Slight forward lean for chest."
+        },
+        {
+          "id": "0313",
+          "sets": 3,
+          "reps": 15,
+          "repsMin": 10,
+          "prog": "double",
+          "restSec": 60,
+          "sg": "A",
+          "note": "RIR 1. Neutral grip; no swing."
+        },
+        {
+          "id": "2910",
+          "sets": 3,
+          "reps": 30,
+          "restSec": 60,
+          "side": true,
+          "note": "30 m per side, LEFT FIRST. 16 kg. Shoulders level; do not lean away."
+        },
+        {
+          "id": "0789",
+          "sets": 1,
+          "mode": "time",
+          "sec": 30,
+          "side": true,
+          "note": "COOL-DOWN STRETCH. Hamstrings."
+        },
+        {
+          "id": "1056",
+          "sets": 1,
+          "mode": "time",
+          "sec": 30,
+          "side": true,
+          "note": "COOL-DOWN STRETCH. Glutes."
+        },
+        {
+          "id": "1801",
+          "sets": 1,
+          "mode": "time",
+          "sec": 30,
+          "side": true,
+          "note": "COOL-DOWN STRETCH. Lats."
+        }
+      ]
+    },
+    {
+      "id": "og3-cardio-int",
+      "name": "Intervals + Mobility",
+      "emoji": "🚴",
+      "ex": [
+        {
+          "id": "2138",
+          "sets": 1,
+          "min": 25,
+          "level": 8,
+          "subs": [
+            "1161",
+            "2192",
+            "3666"
+          ],
+          "note": "5 min easy, then 8 rounds of 30 s HARD (can’t talk) / 90 s easy, then 4 min easy. Swap: rower, elliptical or steep incline walk."
+        },
+        {
+          "id": "4633",
+          "sets": 1,
+          "reps": 5,
+          "side": true,
+          "note": "MOBILITY. World’s greatest stretch."
+        },
+        {
+          "id": "4555",
+          "sets": 1,
+          "reps": 10,
+          "note": "MOBILITY. 90/90 hip switches, slow."
+        },
+        {
+          "id": "4557",
+          "sets": 1,
+          "mode": "time",
+          "sec": 45,
+          "side": true,
+          "note": "MOBILITY. Couch stretch: undoes the desk-sitting hip flexors."
+        },
+        {
+          "id": "4580",
+          "sets": 1,
+          "reps": 10,
+          "note": "MOBILITY. Cat-cow."
+        },
+        {
+          "id": "0945",
+          "sets": 1,
+          "mode": "time",
+          "sec": 60,
+          "note": "MOBILITY. Child’s pose, slow belly breathing."
+        }
+      ]
+    },
+    {
+      "id": "og3-strength-c",
+      "name": "Strength C · Machines & Volume",
+      "emoji": "🔥",
+      "ex": [
+        {
+          "id": "3905",
+          "sets": 1,
+          "reps": 10,
+          "note": "WARM-UP. Arm circles, each direction."
+        },
+        {
+          "id": "8052",
+          "sets": 1,
+          "reps": 8,
+          "side": true,
+          "note": "WARM-UP. Thoracic opener."
+        },
+        {
+          "id": "1503",
+          "sets": 1,
+          "reps": 15,
+          "note": "WARM-UP. Light band."
+        },
+        {
+          "id": "2267",
+          "sets": 3,
+          "reps": 12,
+          "repsMin": 10,
+          "prog": "double",
+          "restSec": 120,
+          "note": "RIR 2. 60 kg until 3×12. Stop before the hips tuck."
+        },
+        {
+          "id": "0576",
+          "sets": 3,
+          "reps": 12,
+          "repsMin": 10,
+          "prog": "double",
+          "restSec": 90,
+          "note": "RIR 2. 39 kg until 3×12. Handles at nipple line."
+        },
+        {
+          "id": "7583",
+          "sets": 3,
+          "reps": 12,
+          "repsMin": 10,
+          "prog": "double",
+          "restSec": 90,
+          "note": "RIR 2. 37 kg. Lean back 10–15°; pull to sternum."
+        },
+        {
+          "id": "2146",
+          "sets": 3,
+          "reps": 12,
+          "repsMin": 8,
+          "prog": "double",
+          "restSec": 90,
+          "note": "RIR 2. Replaces barbell hip thrust. Chin tucked; 1 s squeeze at the top."
+        },
+        {
+          "id": "0292",
+          "sets": 3,
+          "reps": 12,
+          "repsMin": 10,
+          "prog": "double",
+          "restSec": 75,
+          "side": true,
+          "note": "RIR 2. Per arm, LEFT FIRST. 14 kg until 3×12."
+        },
+        {
+          "id": "5609",
+          "sets": 3,
+          "reps": 20,
+          "repsMin": 15,
+          "prog": "double",
+          "restSec": 45,
+          "sg": "A",
+          "note": "RIR 1. Rope at eye height; pull to forehead."
+        },
+        {
+          "id": "0194",
+          "sets": 3,
+          "reps": 12,
+          "repsMin": 10,
+          "prog": "double",
+          "restSec": 45,
+          "sg": "A",
+          "note": "RIR 1. Use ONE stack setting and log the same number each time."
+        },
+        {
+          "id": "0605",
+          "sets": 3,
+          "reps": 12,
+          "repsMin": 10,
+          "prog": "double",
+          "restSec": 45,
+          "sg": "B",
+          "note": "RIR 1. 85 kg. 2 s pause stretched at the bottom."
+        },
+        {
+          "id": "0276",
+          "sets": 3,
+          "reps": 10,
+          "restSec": 45,
+          "side": true,
+          "sg": "B",
+          "note": "Per side. Lower back pressed into the floor the whole time."
+        },
+        {
+          "id": "1801",
+          "sets": 1,
+          "mode": "time",
+          "sec": 30,
+          "side": true,
+          "note": "COOL-DOWN STRETCH. Lats."
+        },
+        {
+          "id": "0643",
+          "sets": 1,
+          "mode": "time",
+          "sec": 30,
+          "side": true,
+          "note": "COOL-DOWN STRETCH. Triceps."
+        },
+        {
+          "id": "1398",
+          "sets": 1,
+          "mode": "time",
+          "sec": 30,
+          "side": true,
+          "note": "COOL-DOWN STRETCH. Calves."
+        }
+      ]
+    },
+    {
+      "id": "og3-long-walk",
+      "name": "Long Walk + Core",
+      "emoji": "🌳",
+      "ex": [
+        {
+          "id": "3004",
+          "sets": 1,
+          "min": 60,
+          "speed": 5.5,
+          "subs": [
+            "2258",
+            "3666"
+          ],
+          "note": "Outdoors, steady brisk pace. Fine to split into 2 × 30 min."
+        },
+        {
+          "id": "0276",
+          "sets": 3,
+          "reps": 10,
+          "restSec": 30,
+          "side": true,
+          "note": "Per side. Slow and controlled."
+        },
+        {
+          "id": "0463",
+          "sets": 2,
+          "mode": "time",
+          "sec": 45,
+          "restSec": 30,
+          "note": "Ribs down, glutes tight."
+        }
+      ]
+    }
+  ],
+  "customEx": []
+}
