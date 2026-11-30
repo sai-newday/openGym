@@ -621,7 +621,7 @@
     },
     {
       "id": "og3-long-walk",
-      "name": "Full Body + Ladders + Walk",
+      "name": "Full Body + Skill Ladders + Walk",
       "emoji": "🌳",
       "ex": [
         {
@@ -656,42 +656,22 @@
           "note": "RIR 2. Moderate day after Friday: keep 1 to 2 reps more in reserve than Monday. Hold one dumbbell at the chest; sit between the heels; elbows inside the knees. Rest 90 s between sets."
         },
         {
-          "id": "0662",
-          "sets": 4,
-          "reps": 1,
-          "pyramid": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "pyramidRest": [
-            10,
-            20,
-            30,
-            0
-          ],
+          "id": "0493",
+          "sets": 3,
+          "reps": 12,
+          "repsMin": 5,
+          "prog": "ladder",
           "restSec": 90,
-          "note": "PUSH-UP LADDER. Weeks 1-4: 1-2-3-4 (10 reps). Weeks 5-8: add a 5 rung, 1-2-3-4-5. Weeks 9-12: 2-4-6-8. Body straight from head to heels, chest to a fist off the floor. If a rung breaks form, finish the ladder with hands on a bench and stay on this phase. Rest 10 s per rep just done between rungs, then 90 s after the ladder."
+          "note": "SKILL LADDER: PUSH-UP, starting on the incline push-up (hands on a bench). Bodyweight only. Add one rep to every set each clean session; once all 3 sets hit 12 the app offers the next rung (kneeling, then floor push-ups): accept the swap and start again at 5. Body straight from head to heels, chest to the bench. Rest 90 s between sets."
         },
         {
-          "id": "0017",
-          "sets": 4,
-          "reps": 1,
-          "pyramid": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "pyramidRest": [
-            15,
-            30,
-            45,
-            0
-          ],
+          "id": "0499",
+          "sets": 3,
+          "reps": 12,
+          "repsMin": 5,
+          "prog": "ladder",
           "restSec": 90,
-          "note": "PULL-UP LADDER. Weight = ASSISTANCE: start at 36 kg, the same as your chin-ups. Weeks 1-4: 1-2-3-4 (10 reps). Weeks 5-8: add a 5 rung, 1-2-3-4-5. Weeks 9-12: same ladder with 5 kg less assistance. Overhand grip, chest to the bar, 2 s down. If a rung breaks, stop the ladder there and log it. Rest 15 s per rep just done between rungs, then 90 s after the ladder."
+          "note": "SKILL LADDER: PULL-UP, starting on the inverted row (bar at hip height, heels on the floor). Bodyweight only. Add one rep to every set each clean session; once all 3 sets hit 12 the app offers the next rung (band-assisted pull-up, then negatives, then chin-ups): accept the swap and start again at 5. Body straight; pull the chest to the bar; 2 s down. Rest 90 s between sets."
         },
         {
           "id": "1459",
