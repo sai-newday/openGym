@@ -1,7 +1,7 @@
 {
   "opengym_plan": 1,
   "exported": "2026-12-19",
-  "name": "12-Week Fat Loss · 3 Strength + 3 Conditioning (Sun rest)",
+  "name": "12-Week Fat Loss · 3 Strength + 2 Conditioning + Full Body (Sun rest)",
   "unit": "kg",
   "week": {
     "1": [
@@ -621,21 +621,58 @@
     },
     {
       "id": "og3-long-walk",
-      "name": "Long Walk + Core",
+      "name": "Full Body + Skill Ladders + Walk",
       "emoji": "🌳",
       "_ts": 1795997000752,
       "ex": [
         {
-          "id": "3004",
+          "id": "3905",
           "sets": 1,
-          "min": 45,
-          "speed": 5.5,
-          "subs": [
-            "2258",
-            "3666"
-          ],
+          "reps": 10,
           "restOff": true,
-          "note": "Brisk walk for 45 min, outdoors if you can, at a pace where talking takes effort. Fine to split into 2 x 25 min. Do the two core moves after, at home is fine."
+          "note": "WARM-UP. Arm circles: 10 forward, 10 back, small to big. No rest, go straight to the next one."
+        },
+        {
+          "id": "4633",
+          "sets": 1,
+          "reps": 5,
+          "side": true,
+          "restOff": true,
+          "note": "WARM-UP. World's greatest stretch, 5 per side. No rest, go straight to the next one."
+        },
+        {
+          "id": "3561",
+          "sets": 1,
+          "reps": 10,
+          "restOff": true,
+          "note": "WARM-UP. Glute bridge march: hips up and level, lift one knee at a time. No rest, go straight to the next one."
+        },
+        {
+          "id": "1760",
+          "sets": 3,
+          "reps": 12,
+          "repsMin": 8,
+          "prog": "double",
+          "restSec": 90,
+          "note": "RIR 2. Moderate day after Friday: keep 1 to 2 reps more in reserve than Monday. Hold one dumbbell at the chest; sit between the heels; elbows inside the knees. Rest 90 s between sets."
+        },
+        {
+          "id": "0493",
+          "sets": 3,
+          "reps": 12,
+          "repsMin": 5,
+          "prog": "ladder",
+          "restSec": 90,
+          "note": "SKILL LADDER: PUSH-UP, starting on the incline push-up (hands on a bench). Bodyweight only. Add one rep to every set each clean session; once all 3 sets hit 12 the app offers the next rung (kneeling, then floor push-ups): accept the swap and start again at 5. Body straight from head to heels, chest to the bench. Rest 90 s between sets."
+        },
+        {
+          "id": "0499",
+          "sets": 3,
+          "reps": 12,
+          "repsMin": 5,
+          "prog": "ladder",
+          "restSec": 90,
+          "note": "SKILL LADDER: PULL-UP, starting on the inverted row (bar at hip height, heels on the floor). Bodyweight only. Add one rep to every set each clean session; once all 3 sets hit 12 the app offers the next rung (band-assisted pull-up, then negatives, then chin-ups): accept the swap and start again at 5. Body straight; pull the chest to the bar; 2 s down. Rest 90 s between sets."
         },
         {
           "id": "0276",
@@ -652,6 +689,18 @@
           "sec": 45,
           "restSec": 30,
           "note": "Front plank: ribs down, glutes tight. Rest 30 s between sets."
+        },
+        {
+          "id": "3004",
+          "sets": 1,
+          "min": 30,
+          "speed": 5.5,
+          "subs": [
+            "2258",
+            "3666"
+          ],
+          "restOff": true,
+          "note": "Brisk walk for 30 min, outdoors if you can, at a pace where talking takes effort. Extend to 60 min on a free day."
         },
         {
           "id": "1059",
