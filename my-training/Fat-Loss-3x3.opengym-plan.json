@@ -1,7 +1,7 @@
 {
   "opengym_plan": 1,
-  "exported": "2026-11-29",
-  "name": "12-Week Fat Loss · 3 Strength + 2 Conditioning + Full Body (Sun rest)",
+  "exported": "2026-12-19",
+  "name": "12-Week Fat Loss · 3 Strength + 3 Conditioning (Sun rest)",
   "unit": "kg",
   "week": {
     "1": [
@@ -28,6 +28,7 @@
       "id": "og3-strength-a",
       "name": "Strength A · Squat & Push",
       "emoji": "🏋️",
+      "_ts": 1796662682722,
       "ex": [
         {
           "id": "3905",
@@ -58,7 +59,7 @@
           "repsMin": 6,
           "prog": "double",
           "restSec": 150,
-          "note": "MAIN LIFT, RIR 2. Hack squat (replaces barbell squat). Start 30 kg; add 10 kg once all 4 sets hit 10. Feet mid-plate, knees track over toes, go to parallel, drive through the whole foot. Rest 2 min 30 s between sets."
+          "note": "MAIN LIFT, RIR 2. You hit 4 x 10 at 30 kg on 12-07, so now 40 kg. Add 10 kg each time all 4 sets reach 10. Feet mid-platform, knees track the toes, lower until thighs are parallel."
         },
         {
           "id": "0314",
@@ -67,8 +68,8 @@
           "repsMin": 6,
           "prog": "double",
           "restSec": 120,
-          "dbLoad": "each",
-          "note": "RIR 2. Weight is PER DUMBBELL, start 10 kg each. Bench 30°; elbows about 45° from the body; lower 2 s to chest level, press up and slightly in. Rest 2 min between sets."
+          "dbLoad": "total",
+          "note": "RIR 2. BOTH DUMBBELLS COMBINED. 14 kg until 4 x 10, then 16 kg. Bench 30°; elbows about 45° from the body; lower to the upper chest."
         },
         {
           "id": "9698",
@@ -77,26 +78,27 @@
           "repsMin": 8,
           "prog": "double",
           "restSec": 120,
-          "note": "RIR 2. Start 18 kg. Chest stays on the pad; pull the dumbbells toward your hips; 1 s squeeze at the top. Rest 2 min between sets."
+          "note": "RIR 2. Both dumbbells combined. 16 kg until 4 x 12, then 18 kg. Chest stays on the pad; pull the dumbbells toward your hips; 1 s squeeze.",
+          "dbLoad": "total"
         },
         {
-          "id": "0599",
+          "id": "0586",
           "sets": 3,
           "reps": 12,
-          "repsMin": 10,
           "prog": "double",
+          "note": "RIR 1. Lying leg curl. 27 kg until 3 x 12 (32 kg only gave 6 to 7 reps). Curl hard, then 3 s lowering; hips stay down on the pad.",
           "restSec": 60,
-          "note": "RIR 1. Start 23 kg. Pad just above the heels; curl hard, then 3 s lowering. Rest 60 s between sets."
+          "repsMin": 10
         },
         {
           "id": "0334",
           "sets": 3,
-          "reps": 20,
-          "repsMin": 12,
+          "reps": 15,
+          "repsMin": 10,
           "prog": "double",
-          "restSec": 45,
-          "sg": "A",
-          "note": "SUPERSET A1, RIR 1. 10 kg. Lead with the elbows up to shoulder height; no swinging. Go straight into A2. Rest 45 s after each round of the pair."
+          "restSec": 60,
+          "note": "RIR 1. Both dumbbells combined. 10 kg: 12 kg only gave 6 reps. Lead with the elbows up to shoulder height; no swinging.",
+          "dbLoad": "total"
         },
         {
           "id": "0200",
@@ -104,9 +106,8 @@
           "reps": 15,
           "repsMin": 12,
           "prog": "double",
-          "restSec": 45,
-          "sg": "A",
-          "note": "SUPERSET A2, RIR 1. Elbows pinned to your sides; spread the rope apart at the bottom. Rest 45 s after each round of the pair."
+          "restSec": 60,
+          "note": "RIR 1. 12.5 kg until 3 x 15. Elbows pinned to your sides; spread the rope apart at the bottom."
         },
         {
           "id": "0318",
@@ -114,10 +115,9 @@
           "reps": 12,
           "repsMin": 10,
           "prog": "double",
-          "restSec": 45,
+          "restSec": 60,
           "side": true,
-          "sg": "B",
-          "note": "SUPERSET B1, RIR 1. Per arm, LEFT FIRST; the right arm matches the left one's reps. Bench 45°, arms hang straight down; no swinging. Go straight into B2. Rest 45 s after each round of the pair."
+          "note": "RIR 1. Per arm, LEFT FIRST; the right arm matches. Weight as you log it (both dumbbells). 10 kg next: you got 20 reps on the first set at 8 kg. Arms hang straight down; no swinging."
         },
         {
           "id": "5107",
@@ -125,9 +125,8 @@
           "reps": 15,
           "repsMin": 8,
           "prog": "double",
-          "restSec": 45,
-          "sg": "B",
-          "note": "SUPERSET B2. Bodyweight only. Knees up to the chest and curl the pelvis up; lower slowly; no swinging. Rest 45 s after each round of the pair."
+          "restSec": 60,
+          "note": "Bodyweight only. Knees up to the chest and curl the pelvis up; lower slowly; no swinging."
         },
         {
           "id": "7553",
@@ -155,12 +154,16 @@
           "restOff": true,
           "note": "COOL-DOWN STRETCH. Standing hamstring stretch: heel forward, flat back, hinge at the hips. Breathe slowly; no bouncing."
         }
-      ]
+      ],
+      "_f": {
+        "ex": 1796662682722
+      }
     },
     {
       "id": "og3-cardio-z2",
       "name": "Zone 2 + Core",
       "emoji": "🚶",
+      "_ts": 1795997000752,
       "ex": [
         {
           "id": "1368",
@@ -189,7 +192,7 @@
         {
           "id": "3666",
           "sets": 1,
-          "min": 40,
+          "min": 30,
           "speed": 5,
           "incline": 8,
           "subs": [
@@ -198,29 +201,27 @@
             "3004"
           ],
           "restOff": true,
-          "note": "ZONE 2 for 40 min: you can talk in full sentences but not sing (about 60 to 70 % of max heart rate). Hands off the rails, stand tall. Swap: elliptical, bike or a brisk outdoor walk. Go straight to the core work."
+          "note": "ZONE 2 for 30 min (go to 40 when you have time): you can talk in full sentences but not sing. Hands off the rails. Swap: elliptical, bike or a brisk walk outdoors."
         },
         {
           "id": "0463",
           "sets": 3,
-          "mode": "time",
-          "sec": 30,
+          "sec": 35,
           "restSec": 30,
-          "note": "Front plank: elbows under shoulders, ribs down, squeeze the glutes. Add 5 s each week, up to 60 s. Rest 30 s between sets."
+          "note": "Front plank: elbows under shoulders, ribs down, squeeze the glutes. 35 s now; add 5 s each week up to 60 s. Rest 30 s between sets."
         },
         {
-          "id": "1470",
+          "id": "0133",
           "sets": 3,
-          "mode": "time",
           "sec": 20,
           "restSec": 30,
           "side": true,
-          "note": "Side plank, per side, LEFT FIRST. Hips high, body in one straight line. Rest 30 s between sets."
+          "note": "Side plank FROM THE KNEES, per side, LEFT FIRST (the full side plank kept getting skipped). Hips high; knees, hips and shoulders in one line. Rest 30 s between sets."
         },
         {
           "id": "1241",
           "sets": 3,
-          "reps": 10,
+          "reps": 12,
           "restSec": 30,
           "side": true,
           "note": "Bird dog, per side. Move slowly; back stays flat; 2 s hold at full reach. Rest 30 s between sets."
@@ -266,6 +267,7 @@
       "id": "og3-strength-b",
       "name": "Strength B · Hinge & Pull",
       "emoji": "💪",
+      "_ts": 1795997000752,
       "ex": [
         {
           "id": "4580",
@@ -293,11 +295,11 @@
         {
           "id": "0085",
           "sets": 4,
-          "reps": 8,
+          "reps": 10,
           "repsMin": 6,
           "prog": "double",
           "restSec": 150,
-          "note": "MAIN LIFT, RIR 2. USE STRAPS. Start 30 kg; add 5 kg once all 4 sets hit 8. Soft knees, bar scrapes the thighs, push the hips back until the hamstrings stretch, then stand tall. Rest 2 min 30 s between sets."
+          "note": "MAIN LIFT, RIR 2. USE STRAPS. 20 kg until all 4 sets reach 10, then add 5 kg. Soft knees; the bar slides down the thighs; hips back; flat back."
         },
         {
           "id": "0572",
@@ -306,7 +308,7 @@
           "repsMin": 6,
           "prog": "double",
           "restSec": 120,
-          "note": "RIR 1. Weight = ASSISTANCE, so less is progress. Start 36 kg. Underhand grip, shoulder width; chin over the bar; 3 s down. Rest 2 min between sets."
+          "note": "RIR 1. Weight = ASSISTANCE, so less is progress. You hit 10, 10, 10, 9 at 36 kg, so now 32 kg. Take 4 to 5 kg off each time all sets reach 10. Underhand, shoulder width."
         },
         {
           "id": "0405",
@@ -315,17 +317,18 @@
           "repsMin": 6,
           "prog": "double",
           "restSec": 120,
-          "note": "RIR 2. Stay on 16 kg until 3 x 10. Back against the pad, press from ear level to overhead; no shrugging. Rest 2 min between sets."
+          "note": "RIR 2. Both dumbbells combined. You hit 3 x 10 at 18 kg, so now 20 kg. Back against the pad; press from ear level to overhead; no shrugging.",
+          "dbLoad": "total"
         },
         {
-          "id": "2290",
+          "id": "4295",
           "sets": 3,
           "reps": 10,
           "repsMin": 8,
           "prog": "double",
           "restSec": 90,
           "side": true,
-          "note": "RIR 2. Per leg, LEFT LEADS; the right matches. Start 8 kg each hand. Rear foot on the bench, drop the back knee straight down. Rest 90 s between sets."
+          "note": "RIR 2. Walking lunge (replaces the split squat, which kept getting skipped). Per leg, LEFT LEADS; the right matches. Weight as both dumbbells combined, start 10 kg. Long step, back knee to just above the floor."
         },
         {
           "id": "0861",
@@ -334,7 +337,7 @@
           "repsMin": 10,
           "prog": "double",
           "restSec": 90,
-          "note": "RIR 2. 39 kg until 3 x 12. Chest tall, pull to the belly button, 1 s squeeze. Rest 90 s between sets."
+          "note": "RIR 2. 44 kg until 3 x 12. Chest tall, pull to the belly button, 1 s squeeze."
         },
         {
           "id": "0009",
@@ -342,9 +345,8 @@
           "reps": 12,
           "repsMin": 8,
           "prog": "double",
-          "restSec": 45,
-          "sg": "A",
-          "note": "SUPERSET A1, RIR 1. Weight = ASSISTANCE. Slight forward lean for chest; lower until the upper arms are level. Go straight into A2. Rest 45 s after each round of the pair."
+          "restSec": 60,
+          "note": "RIR 1. Weight = ASSISTANCE. 36 kg until 3 x 12, then 32 kg. Slight forward lean for chest; lower until the upper arms are level."
         },
         {
           "id": "0313",
@@ -352,9 +354,9 @@
           "reps": 15,
           "repsMin": 10,
           "prog": "double",
-          "restSec": 45,
-          "sg": "A",
-          "note": "SUPERSET A2, RIR 1. Neutral grip, elbows by your sides; no swinging. Rest 45 s after each round of the pair."
+          "restSec": 60,
+          "note": "RIR 1. Both dumbbells combined. 14 kg until 3 x 15, then 18 kg (you got 8 reps at 18). Neutral grip, elbows by your sides; no swinging.",
+          "dbLoad": "total"
         },
         {
           "id": "2910",
@@ -362,7 +364,7 @@
           "reps": 30,
           "restSec": 60,
           "side": true,
-          "note": "Suitcase carry, 30 m per side, LEFT FIRST. 16 kg. Shoulders level, do not lean away from the weight. Rest 60 s between sets."
+          "note": "Suitcase carry, 30 m per side, LEFT FIRST. One dumbbell, 25 kg (you carried 25 for the last set). Shoulders level; do not lean away from the weight."
         },
         {
           "id": "0789",
@@ -397,6 +399,7 @@
       "id": "og3-cardio-int",
       "name": "Intervals + Mobility",
       "emoji": "🚴",
+      "_ts": 1795997000752,
       "ex": [
         {
           "id": "3502",
@@ -482,6 +485,7 @@
       "id": "og3-strength-c",
       "name": "Strength C · Machines & Volume",
       "emoji": "🔥",
+      "_ts": 1795997000752,
       "ex": [
         {
           "id": "3905",
@@ -557,8 +561,7 @@
           "reps": 20,
           "repsMin": 15,
           "prog": "double",
-          "restSec": 45,
-          "sg": "A",
+          "restSec": 60,
           "note": "SUPERSET A1, RIR 1. Rope at eye height; pull to the forehead, thumbs back. Go straight into A2. Rest 45 s after each round of the pair."
         },
         {
@@ -567,8 +570,7 @@
           "reps": 12,
           "repsMin": 10,
           "prog": "double",
-          "restSec": 45,
-          "sg": "A",
+          "restSec": 60,
           "note": "SUPERSET A2, RIR 1. Use ONE stack setting and log the same number each time. Elbows narrow; full stretch behind the head. Rest 45 s after each round of the pair."
         },
         {
@@ -577,8 +579,7 @@
           "reps": 12,
           "repsMin": 10,
           "prog": "double",
-          "restSec": 45,
-          "sg": "B",
+          "restSec": 60,
           "note": "SUPERSET B1, RIR 1. 85 kg. 2 s pause stretched at the bottom, full rise at the top. Go straight into B2. Rest 45 s after each round of the pair."
         },
         {
@@ -587,7 +588,6 @@
           "reps": 10,
           "restSec": 45,
           "side": true,
-          "sg": "B",
           "note": "SUPERSET B2. Dead bug, per side. Lower back pressed into the floor the whole time. Rest 45 s after each round of the pair."
         },
         {
@@ -621,66 +621,21 @@
     },
     {
       "id": "og3-long-walk",
-      "name": "Full Body + Skill Ladders + Walk",
+      "name": "Long Walk + Core",
       "emoji": "🌳",
+      "_ts": 1795997000752,
       "ex": [
         {
-          "id": "3905",
+          "id": "3004",
           "sets": 1,
-          "reps": 10,
+          "min": 45,
+          "speed": 5.5,
+          "subs": [
+            "2258",
+            "3666"
+          ],
           "restOff": true,
-          "note": "WARM-UP. Arm circles: 10 forward, 10 back, small to big. No rest, go straight to the next one."
-        },
-        {
-          "id": "4633",
-          "sets": 1,
-          "reps": 5,
-          "side": true,
-          "restOff": true,
-          "note": "WARM-UP. World's greatest stretch, 5 per side. No rest, go straight to the next one."
-        },
-        {
-          "id": "3561",
-          "sets": 1,
-          "reps": 10,
-          "restOff": true,
-          "note": "WARM-UP. Glute bridge march: hips up and level, lift one knee at a time. No rest, go straight to the next one."
-        },
-        {
-          "id": "1760",
-          "sets": 3,
-          "reps": 12,
-          "repsMin": 8,
-          "prog": "double",
-          "restSec": 90,
-          "note": "RIR 2. Moderate day after Friday: keep 1 to 2 reps more in reserve than Monday. Hold one dumbbell at the chest; sit between the heels; elbows inside the knees. Rest 90 s between sets."
-        },
-        {
-          "id": "0493",
-          "sets": 3,
-          "reps": 12,
-          "repsMin": 5,
-          "prog": "ladder",
-          "restSec": 90,
-          "note": "SKILL LADDER: PUSH-UP, starting on the incline push-up (hands on a bench). Bodyweight only. Add one rep to every set each clean session; once all 3 sets hit 12 the app offers the next rung (kneeling, then floor push-ups): accept the swap and start again at 5. Body straight from head to heels, chest to the bench. Rest 90 s between sets."
-        },
-        {
-          "id": "0499",
-          "sets": 3,
-          "reps": 12,
-          "repsMin": 5,
-          "prog": "ladder",
-          "restSec": 90,
-          "note": "SKILL LADDER: PULL-UP, starting on the inverted row (bar at hip height, heels on the floor). Bodyweight only. Add one rep to every set each clean session; once all 3 sets hit 12 the app offers the next rung (band-assisted pull-up, then negatives, then chin-ups): accept the swap and start again at 5. Body straight; pull the chest to the bar; 2 s down. Rest 90 s between sets."
-        },
-        {
-          "id": "1459",
-          "sets": 3,
-          "reps": 12,
-          "repsMin": 10,
-          "prog": "double",
-          "restSec": 90,
-          "note": "RIR 2. Light: Wednesday is the heavy hinge. Dumbbells slide down the thighs; hips back; flat back; stand tall. Rest 90 s between sets."
+          "note": "Brisk walk for 45 min, outdoors if you can, at a pace where talking takes effort. Fine to split into 2 x 25 min. Do the two core moves after, at home is fine."
         },
         {
           "id": "0276",
@@ -697,18 +652,6 @@
           "sec": 45,
           "restSec": 30,
           "note": "Front plank: ribs down, glutes tight. Rest 30 s between sets."
-        },
-        {
-          "id": "3004",
-          "sets": 1,
-          "min": 30,
-          "speed": 5.5,
-          "subs": [
-            "2258",
-            "3666"
-          ],
-          "restOff": true,
-          "note": "Brisk walk for 30 min, outdoors if you can, at a pace where talking takes effort. Extend to 60 min on a free day."
         },
         {
           "id": "1059",
@@ -754,7 +697,11 @@
           "restOff": true,
           "note": "COOL-DOWN STRETCH. Calf stretch against the wall: back heel down, knee straight. Breathe slowly; no bouncing."
         }
-      ]
+      ],
+      "_f": {
+        "name": 1795997000752,
+        "ex": 1795997000752
+      }
     }
   ],
   "customEx": [],
